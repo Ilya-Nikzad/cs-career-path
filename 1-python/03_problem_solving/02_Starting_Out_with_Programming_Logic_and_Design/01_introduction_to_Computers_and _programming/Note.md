@@ -329,3 +329,137 @@ Software is divided into two major categories:
 1. System Software
 2. Application Software
 
+### 1: System Software
+Core concept: System software consists of programs that control or improve the basic operation of a computer.
+
+Three Major Types:
+
+1. Operating Systems (OS)
+- Purpose: Control hardware, manage devices and storage, and allow other programs to run.
+- Examples: Windows, macOS, iOS, Android, Linux.
+2. Utility Programs
+- Purpose: Perform specialized tasks that improve computer operation or protect data.
+- Examples: Virus scanners, file compression, data backup.
+3. Software Development Tools
+- Purpose: Help programmers create, modify, and test software.
+- Examples: Assemblers, compilers, interpreters.
+Important:
+- Operating System (OS): The most fundamental set of programs on a computer. 
+- It manages hardware operations and provides an environment for other programs to run.
+
+### 2: Application Software
+Core concept: Application software consists of programs that help users perform everyday tasks.
+
+Examples:
+- Word processing programs.
+- Spreadsheet programs.
+- Email programs.
+- Web browsers.
+- Presentation programs.
+- Computer games.
+
+Main Difference:
+- System Software: Manages and controls computer operations and supports the computer's basic functions.
+- Examples: Operating systems and utility programs.
+
+- Application Software: Helps users perform everyday tasks and makes computers useful.
+- Examples: Word processors and web browsers.
+
+---
+## Lesson Summary
+- Computer: A programmable electronic device that performs tasks using instructions.
+- Program: A set of instructions followed by a computer.
+- Hardware: Physical computer components.
+- Five hardware components: CPU, main memory, secondary storage, input devices, and output devices.
+- RAM: Volatile temporary memory used by running programs.
+- ROM: Nonvolatile memory that stores important system programs.
+- Secondary storage: Long-term storage for programs and data.
+- Bit: A binary digit (0 or 1).
+- Byte: Eight bits.
+- Binary: A numbering system using 0s and 1s.
+- ASCII: Character encoding with 128 numeric codes.
+- Unicode: Extensive character encoding supporting many languages.
+- Machine language: Binary instructions directly understood by the CPU.
+- Fetch-decode-execute: The three stages of CPU instruction processing.
+- Assembly language: A low-level language using mnemonics.
+- High-level language: A programming language designed to be easier for humans to use.
+- Syntax: Rules governing the structure of programs.
+- Compiler: Translates a high-level program into a separate machine language program.
+- Interpreter: Translates and executes instructions individually.
+- IDE: Combines programming, translation, and testing tools.
+- System software: Controls and manages computer operations.
+- Application software: Supports everyday user tasks.
+
+---
+
+## Original Textbook Checkpoints
+
+### Section 1.2 – Hardware
+
+- **1.1** What is a program?
+- **1.2** What is hardware?
+- **1.3** List the five major components of a computer system.
+- **1.4** What part of the computer actually runs programs?
+- **1.5** What part of the computer serves as a work area to store a program and its data while the program is running?
+- **1.6** What part of the computer holds data for long periods of time, even when there is no power to the computer?
+- **1.7** What part of the computer collects data from people and from other devices?
+- **1.8** What part of the computer formats and presents data for people or other devices?
+
+### Section 1.3 – How Computers Store Data
+
+- **1.9** What amount of memory is enough to store a letter of the alphabet or a small number?
+- **1.10** What do you call a tiny “switch” that can be set to either on or off?
+- **1.11** In what numbering system are all numeric values written as sequences of 0s and 1s?
+- **1.12** What is the purpose of ASCII?
+- **1.13** What encoding scheme is extensive to represent all the characters of all the languages in the world?
+- **1.14** What do the terms “digital data” and “digital device” mean?
+
+### Section 1.4 – How a Program Works
+
+- **1.15** A CPU understands instructions that are written only in what language?
+- **1.16** A program has to be copied into what type of memory each time the CPU executes it?
+- **1.17** When a CPU executes the instructions in a program, it is engaged in what process?
+- **1.18** What is assembly language?
+- **1.19** What type of programming language allows you to create powerful and complex programs without knowing how the CPU works?
+- **1.20** Each language has a set of rules that must be strictly followed when writing a program. What is this set of rules called?
+- **1.21** What do you call a program that translates a high-level language program into a separate machine language program?
+- **1.22** What do you call a program that both translates and executes the instructions in a high-level language program?
+- **1.23** What type of mistake is usually caused by a misspelled key word, a missing punctuation character, or the incorrect use of an operator?
+
+### Section 1.5 – Types of Software
+
+- **1.24** What fundamental set of programs controls the internal operations of the computer’s hardware?
+- **1.25** What do you call a program that performs a specialized task, such as a virus scanner, a file compression program, or a data backup program?
+- **1.26** Word processing programs, spreadsheet programs, email programs, Web browsers, and game programs belong to what category of software?
+
+---
+
+## Mini Project
+Title: Understanding a Computer System
+
+Objective: Identify the major components of a computer, understand their functions, and classify different types of software.
+
+Instructions:
+1. Create a document titled Computer System Overview.
+2. List the five major hardware components.
+3. Write one function for each component.
+4. Create a comparison table explaining RAM, ROM, and secondary storage.
+5. List five examples of application software.
+6. Classify the following software into system software or application software:
+   - Windows
+   - Microsoft Word
+   - Virus scanner
+   - Web browser
+   - Compiler
+7. Write a short explanation of how a program moves from secondary storage into RAM before the CPU executes it.
+Expected Outcome:
+
+A well-organized document demonstrating an understanding of computer hardware, memory, program execution, and software classifications.
+
+Concepts Practiced:
+- Computer hardware.
+- Five major computer components.
+- RAM, ROM, and secondary storage.
+- Input and output devices.
+- Program execution.
+- System software and application software.
