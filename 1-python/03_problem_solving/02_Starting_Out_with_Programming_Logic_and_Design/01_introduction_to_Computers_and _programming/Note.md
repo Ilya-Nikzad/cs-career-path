@@ -1,7 +1,7 @@
-# Introduction to Computers and Programming
+# Chapter 1: Introduction to Computers and Programming
 ---
 
-## 1 Introduction
+## Topic 1: Introduction
 Computer: An electronic device that performs tasks according to instructions provided by programs.
 - Computers are used in education, business, medicine, entertainment, communication, and many other fields.
 - Computers can perform different tasks because they are programmable.
@@ -11,7 +11,7 @@ Computer: An electronic device that performs tasks according to instructions pro
 - Computer Programming: The process of creating instructions that tell computers what to do.
 
 ---
-## 2 Hardware
+## Topic 2: Hardware
 Hardware: The physical devices and components that make up a computer.
 
 A typical computer system has five major components:
@@ -102,7 +102,230 @@ Output device: A component that formats and presents computer-generated data.
 Disk drives can also function as output devices because they receive data for storage. Like when we save the data
 
 ---
-
-## 3 How Computers Store Data
+## Topic 3: How Computers Store Data
 
 Core concept: All data stored in a computer is converted into sequences of binary digits (0s and 1s).
+
+### 1: What Is Binary?
+- Binary is a number system that uses only two digits: 0 and 1.
+- It is also called the Base-2 Number System.
+- Computers use binary to represent and process information. 
+
+Important:
+- 0 = Off
+- 1 = On
+
+Bits and Bytes
+```
+Term	Meaning
+1 bit	One binary digit (0 or 1)
+1 byte	8 bits
+8 bits	256 possible combinations
+1 byte	Represents decimal values from 0 to 255
+```
+Important rules:
+- 8 bits can produce 256 different combinations.
+- The minimum value of one byte is 0.
+- The maximum value of one byte is 255.
+
+### 2: Binary Position Values
+Every binary digit has a position value.
+
+Rules:
+1. Start counting positions from the right.
+2. The rightmost position has a value of 1.
+3. Double the value for every position moving to the left.
+4. Each position represents a power of 2.
+```
+Binary:          0    1    1    0    0    1    0    1
+Position:        8    7    6    5    4    3    2    1
+Exponent:        2⁷   2⁶   2⁵   2⁴   2³   2²   2¹   2⁰
+Position Value: 128   64   32   16   8    4    2    1
+```
+why exponent starts from zero?
+
+According to the rules of mathematics, any non-zero number raised to the power of zero equals 1 (2⁰ = 1).
+
+If we didn't use the zero exponent, the first column would start at 2 (2¹), 
+
+and we would never be able to represent the number 1.
+
+Why does the position start at one?
+
+Because "position 1" is simply a human counting convention used to name the first column, not a mathematical value.
+
+### 3: Binary to Decimal Conversion Rules
+Follow these steps to convert a binary number into a decimal number.
+1. Write down the binary number.
+2. Write the position values underneath each binary digit.
+3. Check each binary digit.
+4. If the digit is 1, keep its position value.
+5. If the digit is 0, replace its position value with 0.
+6. Add all the remaining values.
+7. The total is your decimal answer.
+
+Like:
+```
+Binary:           0    1    1    0    0    1    0    1
+Position Value:  128  64   32   16    8    4    2    1
+Calculation: 64 + 32 + 4 + 1 = 101
+```
+Storage Capacity
+- One byte (8 bits): Can represent unsigned integers from 0 to 255.
+- Two bytes (16 bits): Can represent unsigned integers from 0 to 65,535.
+- Larger integers: Require more bits (and potentially more bytes) to represent them.
+
+### 4: Storing Characters
+Computers store characters by converting them into numeric codes, which are then stored in binary.
+
+ASCII (American Standard Code for Information Interchange):
+- A character-encoding scheme containing 128 numeric codes.
+- Represents English letters, punctuation marks, and other characters.
+- Example: Uppercase A has ASCII code 65.
+
+Unicode:
+- An extensive character-encoding scheme.
+- Compatible with ASCII.
+- Supports characters from many of the world's languages.
+- Increasingly becoming the standard character set used in the computer industry.
+
+### 5: Advanced Number Storage
+Core concept: Different types of numbers require special encoding techniques to be stored in binary.
+
+```
+Negative numbers (e.g., −5): Two's complement.
+Real numbers (e.g., 3.14159): Floating-point notation.
+```
+- Two's complement: Stores negative integers.
+- Floating-point notation: Stores real numbers with decimal or fractional parts.
+
+### 6: Other Types of Digital Data
+- Digital data: Information stored in binary (0s and 1s).
+- Digital device: A device that processes binary data.
+
+Examples:
+- Images: Made up of tiny colored dots called pixels. Each pixel's color is stored as a binary code.
+- Music: Divided into small pieces called samples. Each sample is converted into a binary number.
+
+Important: More samples per second produce sound that more closely resembles the original music.
+
+CD-quality audio uses more than 44,000 samples per second.
+
+---
+## Topic 4: How a Program Works
+
+### 1: CPU Operations
+The CPU performs basic operations, including:
+- Reading data from memory.
+- Adding, subtracting, multiplying, and dividing numbers.
+- Moving data between memory locations.
+- Comparing values.
+
+The CPU does not perform tasks independently. It follows instructions provided by programs.
+
+Machine Language:
+- The only language directly understood by the CPU.
+- Instructions are written in binary (0s and 1s).
+- Each CPU has an instruction set containing all the instructions it can execute.
+- Different CPU brands may have different instruction sets.
+
+### 2: Program Execution
+Programs are normally stored on secondary storage devices.
+
+To execute a program:
+1. The program is copied from secondary storage into RAM.
+2. The CPU executes the program from RAM.
+
+### 3: Fetch-Decode-Execute Cycle
+Core concept: The CPU repeatedly performs three steps to process each instruction.
+1. Fetch: Retrieves the next instruction from memory.
+2. Decode: Determines what operation the instruction requires.
+3. Execute: Performs the required operation.
+Remember: This continuous process is called the Fetch-Decode-Execute Cycle.
+
+### 4: Assembly Language
+Core concept: Assembly language is a low-level programming language that uses short words called mnemonics instead of binary instructions.
+
+Examples of Mnemonics:
+- add: Adds numbers.
+- mul: Multiplies numbers.
+- mov: Moves a value to a location.
+
+Important:
+- Easier to read than machine language.
+- Requires knowledge of CPU operations.
+- Different CPU brands typically have different assembly languages.
+- Cannot be executed directly by the CPU.
+Assembler: A program that translates assembly language into machine language.
+
+### 5: High-Level Languages
+Core concept: A high-level programming language allows programmers to create complex programs without needing detailed knowledge of CPU operations.
+
+Advantages:
+- Uses easy-to-understand words and instructions.
+- Requires fewer instructions than assembly language.
+- Allows programmers to focus on what their programs should do.
+
+Examples of High-Level Programming Languages:
+- Ada: Developed mainly for U.S. Department of Defense applications.
+- BASIC: Designed for beginners to learn programming.
+- FORTRAN: Designed for mathematical calculations; the first high-level programming language.
+- COBOL: Designed for business applications.
+- Pascal: Originally designed for teaching programming.
+- C: Created in 1972 at Bell Laboratories.
+- C++: Created in 1983; a powerful general-purpose language.
+- C#: Microsoft's language for developing .NET applications.
+- Java: Used for computer and Internet applications.
+- JavaScript: Used in web pages; not related to Java.
+- Python: General-purpose language used in business and academic applications.
+- Ruby: General-purpose language popular for web server programs.
+- Rust: Designed for high performance, memory safety, and concurrent execution.
+- Visual Basic: Microsoft's language and development environment for Windows applications.
+
+### 6: Elements of a High-Level Programming Language
+- Keywords / Reserved Words: Words with predefined meanings that cannot be used for other purposes.
+- Operators: Symbols that perform operations on data (e.g., + for addition).
+- Syntax: Rules that determine how programming elements must be arranged and used.
+- Statements: Individual instructions written using programming elements.
+- Source Code: Instructions written by a programmer in a high-level language.
+- Syntax Error: A programming mistake, such as a misspelled keyword, missing punctuation, or incorrect operator usage.
+Important: Programming languages require correct syntax. Even one syntax error can prevent a program from executing.
+
+### 7: Compilers and Interpreters
+Core concept: High-level programs must be translated into machine language because the CPU only understands machine language.
+
+1. Compiler
+- Translates the entire program into a separate machine language program.
+- Compilation and execution are separate processes.
+- Produces a program that can run independently of the compiler.
+- Compiled programs generally execute faster.
+2. Interpreter
+- Translates and executes instructions individually.
+- Processes and executes each instruction immediately.
+- Translation and execution happen together.
+- Typically does not create a separate machine language program.
+Key Difference:
+- Compiler: Translates the whole program first, then executes it.
+- Interpreter: Translates and executes instructions one at a time.
+
+### 8: Integrated Development Environments (IDEs)
+Core concept: IDE is a software package that combines tools for writing, translating, testing, and debugging programs.
+
+Most IDEs include:
+1. Code Editor: Used to write and edit code.
+2. Compiler or Interpreter: Translates code into machine language or executes it.
+3. Testing and Debugging Tools: Used to test programs and find errors.
+Examples of IDEs:
+- Microsoft Visual Studio
+- Eclipse
+- NetBeans
+- Dev-C++
+- jGRASP
+
+---
+
+## Topic 5: Types of Software
+Software is divided into two major categories:
+1. System Software
+2. Application Software
+

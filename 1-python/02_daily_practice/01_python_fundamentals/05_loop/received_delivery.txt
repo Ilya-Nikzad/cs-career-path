@@ -1,0 +1,10 @@
+Supplier, Product, Received quantity
+Northstar Supplies, USB Cable, 20
+Northstar Supplies, Wireless Mouse, 8
+Northstar Supplies, Keyboard, 8
+BrightTech Wholesale, Monitor, 5
+BrightTech Wholesale, USB Cable, 18
+BrightTech Wholesale, Headset, 3
+City Office Products, Keyboard, 12
+City Office Products, Webcam, 0
+City Office Products, Mouse Pad, 10
