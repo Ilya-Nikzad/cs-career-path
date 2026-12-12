@@ -69,3 +69,38 @@
  B. The author states that forklift driving is dangerous and gives examples of forklift accidents to support that idea.
  C. The author lists the features of forklifts and describes their benefits.
  D. The author explains the pros and cons of forklift driving to present a balanced picture of the value of forklifts.
+
+
+11.	The author of Passage 1 most likely notes that the majority of GMO crops are cultivated by “small, resource-poor farmers in developing countries” in order to
+ A. highlight how GMO foods can be harmful to struggling farmers
+ B. suggest that GMO foods can be beneficial to struggling farmers ✔️
+ C. illustrate how GMO foods can be more expensive for consumers
+ D. explain why GMO crops often fail
+
+
+12.	Passage 2 is primarily concerned with
+ A. the uses and misuses of GMO foods
+ B. the origin and development of GMO foods
+ C. the unexpected benefits of GMO foods
+ D. the safety and reliability of GMO foods ✔️
+
+
+13.	What can be inferred from the first paragraph of Passage 2?
+ A. American physicians, as a group, are completely unaware of the potential dangers of GMOs.
+ B. The labels of some foods containing GMO ingredients do not indicate that the products contain genetically modified components. ✔️
+ C. GMO foods have been proven to cause certain chronic conditions.
+ D. Independent safety testing has been completed for most GMO foods.
+
+
+14.	The two passages primarily disagree about whether or not
+ A. GMO foods can help support a growing world population
+ B. GMO foods are better able to withstand drought and insect infestation than natural foods
+ C. GMO foods are largely a positive development for global food production ✔️
+ D. scientists who study GMO foods are worthy of recognition
+
+
+15.	Passage 2 cites the example of a major crop failure in South Africa to illustrate the dangers of planting with GMO seeds. Which paragraph in Passage 1 offers a counterexample that weakens this position?
+ A. paragraph 1
+ B. paragraph 2
+ C. paragraph 4
+ D. paragraph 5 ✔️
