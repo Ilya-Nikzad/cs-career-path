@@ -10,7 +10,7 @@ The result of multiplication is called the product.
 Key terms
 - Factors: The numbers being multiplied.
 - Product: The answer.
-- Multiplication symbol: \(\times\)
+- Multiplication symbol: x
 
 Properties of Multiplication
 1. Commutative Property: Changing the order of numbers does not change the product.
